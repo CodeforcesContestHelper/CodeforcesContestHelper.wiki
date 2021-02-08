@@ -11,9 +11,15 @@ Codeforces Contest Helper 是一个基于 HTML/JS/CSS 开发的自动监测 Code
 
 ## 图示
 
-![](https://s3.ax1x.com/2021/02/03/ylFJRP.png)
-![](https://s3.ax1x.com/2021/02/03/ylFUsS.png)
-![](https://s3.ax1x.com/2021/02/03/ylFaqg.png)
+![](https://cdn.luogu.com.cn/upload/image_hosting/msni3fvj.png)
+
+---
+
+![](https://cdn.luogu.com.cn/upload/image_hosting/jqbee3jd.png)
+
+---
+
+![](https://cdn.luogu.com.cn/upload/image_hosting/fn9he0jm.png)
 
 
 ## 下载和运行
